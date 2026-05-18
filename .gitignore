@@ -1,0 +1,60 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Datasets and raw data
+datasets/
+data/raw/
+data/downloads/
+data/images/
+data/annotations/
+images/
+annotations/
+*.mat
+*.xml
+*.npy
+*.npz
+*.tfrecord
+*.tfrecords
+
+# Large image/data archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.gz
+
+# Generated outputs, checkpoints, and model artifacts
+models/
+checkpoints/
+outputs/
+generated/
+results/generated/
+*.h5
+*.keras
+*.ckpt
+*.ckpt.*
+*.pkl
+*.joblib
+
+# Executed notebook copy; commit only after stripping outputs
+Lab_5.ipynb
